@@ -1,0 +1,467 @@
+/* -------------------- */
+/* BASIC RESET */
+/* -------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #F9F5F6;
+    color: #333;
+}
+
+/* -------------------- */
+/* NAVBAR */
+/* -------------------- */
+.navbar {
+    background: #FDE2E4;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #C86B85;
+}
+
+.navbar nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #444;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: 0.3s;
+    position: relative;
+}
+
+/* Hover effect */
+.navbar nav a:hover {
+    background: #FFC9D1;
+    color: #000;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* Active page */
+.navbar nav a.active {
+    background: #FFB6C1;
+    color: #000;
+}
+
+/* Underline animation */
+.navbar nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #C86B85;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover::after {
+    width: 100%;
+}
+/* -------------------- */
+/* HERO SECTION */
+/* -------------------- */
+.hero {
+    height: 75vh;
+    background: url("dress33.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.hero-text h2 {
+    font-size: 45px;
+    color: #fff;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #fff;
+    margin: 10px 0 20px;
+}
+
+.btn {
+    background: #FFC9D1;
+    padding: 10px 20px;
+    color: #000;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background: #FCD5CE;
+}
+
+/* Small button */
+.btn-small {
+    display: inline-block;
+    background: #FFC9D1;
+    padding: 6px 14px;
+    border-radius: 8px;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #333;
+}
+
+/* -------------------- */
+/* HIGHLIGHTS */
+/* -------------------- */
+.highlights {
+    padding: 50px;
+    text-align: center;
+}
+
+.sec-title {
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #C86B85;
+    font-weight: 700;
+}
+
+.highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 15px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.category-card img {
+    width: 100%;
+    height: 250px;          /* same height for all */
+    object-fit: cover;      /* crop nicely */
+    border-radius: 14px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+.card h3 {
+    margin-top: 10px;
+}
+.category-card {
+    text-align: center;
+}
+
+/* -------------------- */
+/* COLLECTION GRID */
+/* -------------------- */
+.collection-grid {
+    padding: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.collection-card {
+    background: white;
+    border-radius: 14px;
+    padding: 15px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.collection-card img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+/* -------------------- */
+/* CATEGORY PAGE */
+/* -------------------- */
+.category-buttons {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.cat-btn {
+    padding: 10px 18px;
+    margin: 8px;
+    background: #FFC9D1;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.cat-btn:hover {
+    background: #FDE2E4;
+}
+
+.category-grid {
+    padding: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.category-card img {
+    width: 100%;
+    border-radius: 14px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.category-card {
+    text-align: center;
+}
+
+/* -------------------- */
+/* LOOK DETAILS */
+/* -------------------- */
+.look-details {
+    padding: 40px;
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.look-img img {
+    width: 350px;
+    border-radius: 14px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.look-info {
+    flex: 1;
+}
+
+.color-options {
+    display: flex;
+    gap: 15px;
+    margin: 10px 0 20px;
+}
+
+.color-circle {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: block;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.details-list li {
+    margin-bottom: 8px;
+}
+
+/* -------------------- */
+/* SLIDER */
+/* -------------------- */
+.slider-container {
+    width: 90%;
+    margin: auto;
+    position: relative;
+}
+
+.slider {
+    display: flex;
+    overflow: hidden;
+}
+
+.slide {
+    width: 100%;
+    display: none;
+    border-radius: 12px;
+}
+
+.slide.active {
+    display: block;
+}
+
+.slide-btn {
+    position: absolute;
+    top: 40%;
+    background: #FFC9D1;
+    border: none;
+    font-size: 25px;
+    padding: 10px 14px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.left {
+    left: 10px;
+}
+.right {
+    right: 10px;
+}
+
+/* -------------------- */
+/* PALETTE */
+/* -------------------- */
+.palette-section {
+    padding: 40px;
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.palette-card {
+    text-align: center;
+}
+
+.color-box {
+    width: 120px;
+    height: 120px;
+    border-radius: 14px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+}
+
+/* -------------------- */
+/* ABOUT PAGE */
+/* -------------------- */
+.about-section,
+.contact-section {
+    padding: 40px;
+    text-align: center;
+}
+
+.about-text {
+    max-width: 700px;
+    margin: auto;
+    margin-bottom: 20px;
+    font-size: 17px;
+}
+
+.contact-form {
+    max-width: 450px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #FFC9D1;
+}
+
+/* -------------------- */
+/* FOOTER */
+/* -------------------- */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: #FDE2E4;
+    margin-top: 30px;
+    box-shadow: 0 -2px 6px rgba(0,0,0,0.1);
+}
+
+
+/* -------- FIX: PALETTE ALIGNMENT -------- */
+
+.palette-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Color name text */
+.palette-card p {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Optional: slightly better pink */
+.pink { background: #ff69b4; color: white; }
+.lavender { background: #e6e6fa; }
+.peach { background: #ffdab9; }
+.mint { background: #98ff98; }
+.cream { background: #fffdd0; }
+/* New Colors */
+.blue { background: #add8e6; }      /* Baby Blue */
+.lilac { background: #d8bfd8; }     /* Light Lilac */
+
+.logo-img {
+  width: 220px;
+  height: auto;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+/* Existing code above... */
+
+/* --- FINAL ADDITIONS --- */
+
+.card p {
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* LOGIN OVERLAY */
+#loginOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5); /* dim background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.login-box {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.login-box h2 {
+    color: #C86B85;
+    margin-bottom: 15px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #FFC9D1;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    background: #FFC9D1;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background: #FCD5CE;
+}
